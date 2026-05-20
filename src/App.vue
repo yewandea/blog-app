@@ -5,7 +5,7 @@ import ErrorBoundary from './components/ErrorBoundary.vue'
 <template>
   <div class="app">
     <header class="site-header">
-      <RouterLink to="/" class="logo">✦ The Blog</RouterLink>
+      <RouterLink to="/" class="logo">✦ Yewande's Blog</RouterLink>
     </header>
 
     <ErrorBoundary>
